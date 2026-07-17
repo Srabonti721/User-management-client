@@ -6,7 +6,7 @@ const userPromise = fetch('http://localhost:3000/user').then(res=>res.json())
 function App() {
   return (
     <>
-<h1>user data is comming</h1>
+<h1>user management application </h1>
 <Users userPromise={userPromise}></Users>
 
     </>
